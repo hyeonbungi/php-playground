@@ -1,0 +1,24 @@
+# Composer
+/vendor/
+composer.lock
+
+# IDE
+.vscode/settings.json
+.idea/
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
